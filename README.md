@@ -53,8 +53,8 @@ Do not upload your `.env` file or API key to GitHub.
 
 ## Deployment
 
-Create a new GitHub repository named `chat-app`, push this project, and import that repository into Vercel. Add `GOOGLE_GENERATIVE_AI_API_KEY` and `MONGO_URI` to the Vercel project environment variables before deploying. `PORT` is optional on Vercel.
+ I Create a new GitHub repository named `chat-app`, push this project, and import that repository into Vercel. Add `GOOGLE_GENERATIVE_AI_API_KEY` and `MONGO_URI` to the Vercel project environment variables before deploying. `PORT` is optional on Vercel.
 
 ## Live Link
 
-Not deployed yet. Add the Vercel deployment URL here after deployment.
+
