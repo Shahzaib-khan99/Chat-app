@@ -24,13 +24,13 @@ A simple chatbot built from the Session-4 `ai-app` starter project. The chatbot 
 
 ## Environment Variables
 
-Create a `.env` file in the project root. The required variable names are:
+I Create a `.env` file in the project root. The required variable names are:
 
 - `GOOGLE_GENERATIVE_AI_API_KEY`
 - `MONGO_URI`
 - `PORT` (optional; defaults to `3000`)
 
-Do not upload your `.env` file or API key to GitHub.
+ I Do not upload  `.env` file or API key to GitHub.
 
 ## Run Locally
 
@@ -42,14 +42,14 @@ Do not upload your `.env` file or API key to GitHub.
    npm install
    ```
 
-4. Create a `.env` file and add the environment variables listed above.
+4. I Create a `.env` file and add the environment variables listed above.
 5. Start the application:
 
    ```bash
    npm run dev
    ```
 
-6. Open `http://localhost:3000` in your browser.
+6.  then I Open `http://localhost:3000` in my browser.
 
 ## Deployment
 https://chat-app-ten-cyan-59.vercel.app/
